@@ -83,7 +83,8 @@ for f in "${FILES[@]}"; do
   echo "Frame: ${w}x${h} at ${fps} fps, length ${dur} s"
   echo "Hard cuts: ${ncuts} (first 10 s: ${first10}), average shot ${asl} s"
   echo "Frozen end card: ${tail_s} s (${tail_pct}% of runtime)"
-  echo "Loudness: ${lufs} LUFS integrated, range ${lra} LU, true peak ${tp} dBTP"
+  if [ "$lufs" = "no audio" ]; then echo "Loudness: no audio stream"; else
+  echo "Loudness: ${lufs} LUFS integrated, range ${lra} LU, true peak ${tp} dBTP"; fi
   echo
   ROWS+=("| $(basename "$f") | ${w}x${h} | ${fps} | ${dur} s | ${ncuts} | ${first10} | ${asl} s | ${tail_s} s (${tail_pct}%) | ${lufs} | ${lra} | ${tp} |")
 done

@@ -153,6 +153,6 @@ One motion rule (example): word entry over 3 frames at 25 fps: opacity 0 to 100,
 
 ## Scripts
 
-- `scripts/measure_video.sh`: frame, fps, length, cuts, average shot, frozen end card share, LUFS, LRA, true peak for each file, plus a comparison table. Needs ffmpeg. Run with `--help`.
+- `scripts/measure_video.sh`: frame, fps, length, cuts, average shot, frozen end card share, LUFS, LRA, true peak for each file, plus a comparison table. Needs ffmpeg (ffprobe comes with it). Run with `--help`.
 - `scripts/sample_color.sh`: average colour of a small patch at a given time, as hex, RGB, hue, saturation, brightness and a G minus B skin check. Needs ffmpeg. Run with `--help`.
 - `templates/style-guide-outline.md`: the section order for the guide, ready to fill.
